@@ -21,7 +21,7 @@ A full-screen, chapter-based portfolio (no long scrolling page) built with **Nex
 
 ## 1. Quick start
 
-Requires **Node.js 20.9+**.
+Requires **Node.js 26** (pinned in `package.json` so Vercel never jumps to a new major version unannounced).
 
 ```bash
 npm install
